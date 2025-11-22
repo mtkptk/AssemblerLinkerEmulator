@@ -1,0 +1,8 @@
+.section C
+ld 2, %r1
+ld 3, %r2
+sub %r2, %r1
+halt
+halt
+.end
+

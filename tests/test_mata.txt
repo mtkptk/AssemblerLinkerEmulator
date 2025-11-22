@@ -1,0 +1,15 @@
+.section C
+.word 1234
+.word d
+label_1: .word 0xABCD
+.word 0xDEF0ABCD
+label_2:
+.word label_1
+
+.section E
+push %r1
+pop %r2
+not %r3
+add %r1, %r2
+shr %r4, %r5
+.end
